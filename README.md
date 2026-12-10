@@ -16,6 +16,7 @@ download and run, no installation required.
 
 #### Run
 ```shell
+cd /tmp
 curl -O https://raw.githubusercontent.com/pcpropalo/os-osk/main/os-osk.py
 chmod +x os-osk.py
 ./os-osk.py
